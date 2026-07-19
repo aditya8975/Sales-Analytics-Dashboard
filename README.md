@@ -25,6 +25,38 @@ Built as a portfolio project demonstrating a realistic analyst workflow on a
 
 ---
 
+---
+![Project Home](images/01_monthly_sales_trend.png)
+---
+---
+![Project Home](images/02_monthly_profit_trend.png)
+---
+---
+![Project Home](images/03_category_distribution.png)
+---
+---
+![Project Home](images/04_region_performance.png)
+---
+---
+![Project Home](images/05_customer_analysis.png)
+---
+---
+![Project Home](images/06_correlation_heatmap.png)
+---
+---
+![Project Home](images/07_top_products.png)
+---
+---
+![Project Home](images/08_top_customers.png)
+---
+---
+![Project Home](images/09_profit_margin_by_category.png)
+---
+---
+![Project Home](images/10_shipmode_ordersize.png)
+---
+
+
 ## Business Problem
 
 A global retail company sells Furniture, Technology, and Office Supplies
