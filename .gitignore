@@ -1,0 +1,29 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*.pyc
+
+# Environments
+venv/
+env/
+.venv/
+
+# Data (raw/processed CSVs can be large — regenerate via scripts instead of committing)
+# Comment these out if you want the sample data tracked in the repo
+# data/raw/*.csv
+# data/processed/*.csv
+
+# Power BI
+*.pbix.bak
+~$*.pbix
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
